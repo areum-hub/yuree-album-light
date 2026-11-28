@@ -31,6 +31,3 @@ Android · v1.12 · 개인 소장용 무료 배포
 
 본 콘텐츠는 비공식 팬메이드 창작물이며, 아티스트 및 소속사, 카카오와 관련이 없습니다.
 
----
-
-[Release v1.12](https://github.com/areum-hub/yuree-album-light/releases/tag/v1.12)
