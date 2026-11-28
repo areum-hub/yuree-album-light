@@ -14,7 +14,7 @@
 ## Preview · 최종 디자인 시안
 
 <p align="center">
-  <img src="assets/preview-v1.12.png" alt="Album Light Edition v1.12 최종 디자인 시안: 친구 목록과 공연메이트 채팅방" width="640">
+  <img src="assets/preview-final-v1.12.png" alt="Album Light Edition v1.12 최종 디자인 시안: 친구 목록과 공연메이트 채팅방" width="640">
 </p>
 
 ## Download
