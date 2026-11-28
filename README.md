@@ -11,10 +11,10 @@
 - 손글씨 스타일의 채팅 탭 아이콘
 - 부드러운 색감의 채팅 배경과 말풍선
 
-## Preview · 디자인 시안
+## Preview · 최종 디자인 시안
 
 <p align="center">
-  <img src="assets/preview-v1.12.png" alt="Album Light Edition v1.12 디자인 시안: 친구 목록과 공연메이트 채팅방" width="640">
+  <img src="assets/preview-v1.12.png" alt="Album Light Edition v1.12 최종 디자인 시안: 친구 목록과 공연메이트 채팅방" width="640">
 </p>
 
 ## Download
@@ -35,7 +35,7 @@ Android · v1.12 · 개인 소장용 무료 배포
 
 ## Bonus Wallpaper
 
-테마와 어울리는 휴대폰 배경화면도 함께 준비했습니다. 마음에 드시는 분들은 자유롭게 저장해 사용해 주세요. Android와 iOS 모두 배경화면으로 사용할 수 있습니다.
+테마와 어울리는 휴대폰 배경화면도 함께 준비했습니다. 마음에 드시는 분들은 자유롭게 저장해 사용해 주세요.
 
 ## Notice
 
