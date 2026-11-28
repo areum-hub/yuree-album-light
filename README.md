@@ -6,6 +6,12 @@
 
 따뜻한 종이 질감과 은은하게 번지는 라벤더, 미스트 블루를 통해 담백하고 정갈한 분위기를 담았습니다.
 
+## Preview · 디자인 시안
+
+<p align="center">
+  <img src="assets/preview-v1.12.png" alt="Album Light Edition v1.12 디자인 시안: 친구 목록과 채팅방" width="640">
+</p>
+
 ## Download
 
 [![카카오톡 테마 다운로드](https://img.shields.io/badge/%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%86%A1%20%ED%85%8C%EB%A7%88%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-111111?style=for-the-badge&logo=android&logoColor=white)](https://github.com/areum-hub/yuree-album-light/releases/download/v1.12/Yuree_Album_Light_v1.12.apk)
