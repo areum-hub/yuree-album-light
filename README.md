@@ -8,16 +8,13 @@
 
 ## Download
 
-| 콘텐츠 | 다운로드 |
-| --- | --- |
-| 카카오톡 테마 · Android · v1.12 | [APK 다운로드](https://github.com/areum-hub/yuree-album-light/releases/download/v1.12/Yuree_Album_Light_v1.12.apk) |
-| 추가 휴대폰 배경화면 | [PNG 다운로드](https://github.com/areum-hub/yuree-album-light/releases/download/v1.12/Yuree_Album_Wallpaper.png) |
+[![카카오톡 테마 다운로드](https://img.shields.io/badge/%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%86%A1%20%ED%85%8C%EB%A7%88%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-111111?style=for-the-badge&logo=android&logoColor=white)](https://github.com/areum-hub/yuree-album-light/releases/download/v1.12/Yuree_Album_Light_v1.12.apk)
 
-개인 소장용으로 무료 제공합니다.
+[![휴대폰 배경화면 다운로드](https://img.shields.io/badge/%ED%9C%B4%EB%8C%80%ED%8F%B0%20%EB%B0%B0%EA%B2%BD%ED%99%94%EB%A9%B4%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-F2F2F2?style=for-the-badge)](https://github.com/areum-hub/yuree-album-light/releases/download/v1.12/Yuree_Album_Wallpaper.png)
+
+Android · v1.12 · 개인 소장용 무료 배포
 
 ## KakaoTalk Theme
-
-일상 속 대화에도 최유리의 음악처럼 잔잔하고 따뜻한 감성이 함께하기를 바랍니다.
 
 ### 설치 방법
 
@@ -25,18 +22,14 @@
 2. 안드로이드 휴대폰에 설치합니다.
 3. 카카오톡 설정 → 테마 → 사용자 테마에서 적용합니다.
 
-카카오톡 테마는 Android 전용입니다.
-
 ## Bonus Wallpaper
 
-휴대폰 배경화면도 추가로 제작했습니다.  
-마음에 드시는 분들은 자유롭게 저장하여 개인 소장용으로 사용해 주세요.
-
-최유리의 음악을 좋아하는 분들에게 작은 선물이 되었으면 좋겠습니다.
+휴대폰 배경화면도 함께 준비했습니다.  
+마음에 드시는 분들은 자유롭게 저장해 사용해 주세요.
 
 ## Notice
 
-본 콘텐츠는 비공식 팬메이드 창작물이며, 아티스트 및 소속사, 카카오와 관련이 없습니다. 비상업적 목적으로 무료 제공합니다.
+본 콘텐츠는 비공식 팬메이드 창작물이며, 아티스트 및 소속사, 카카오와 관련이 없습니다.
 
 ---
 
